@@ -20,15 +20,15 @@ int main()
         printf("%d", c);
         break;
     case 2:
-        printf("Enter 2 numbers");
+        printf("Enter 2 numbers ");
         scanf("%d%d", &a, &b);
         c = a - b;
         printf("%d", c);
         break;
     default:
         printf("you have passed a wrong key");
-        printf("press 3 to end program");
-        printf("\n press any key to continue");
+        printf("\n press 3 to end program");
+        printf("\n OR \npress any other key to continue");
     }
     }
     return 0;
