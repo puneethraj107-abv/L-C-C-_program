@@ -3,7 +3,8 @@
 int main()
 {
     {
-    int a, b, c, choice; while(choice != 3)
+    int a, b, c, choice;
+    while(choice != 3)
     {
     /* Printing the available options */
     printf("\n 1. Press 1 for addition");
