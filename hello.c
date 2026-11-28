@@ -1,8 +1,27 @@
 #include <stdio.h>
-#define PI 3.14
-int main() {
-    float radius = 5;
-    float area = PI * radius * radius;
-    printf("Area = %.2f", area);
+
+int main()
+{
+    int num;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    if(num >= 0)
+    {
+        if(num == 0)
+        {
+            printf("The number is zero");
+        }
+        else
+        {
+            printf("The number is positive");
+        }
+    }
+    else
+    {
+        printf("The number is negative");
+    }
+
     return 0;
 }
