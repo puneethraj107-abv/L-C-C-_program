@@ -1,10 +1,8 @@
-#include <iostream>
-using namespace std;
-int main()
-{
-    int count=10;
-    for(int i=1;i<=count;i++){
-        cout<<i<<"\n";
-    }
+#include <stdio.h>
+#define PI 3.14
+int main() {
+    float radius = 5;
+    float area = PI * radius * radius;
+    printf("Area = %.2f", area);
     return 0;
 }

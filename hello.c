@@ -1,26 +1,8 @@
 #include <stdio.h>
-
-// Function declaration
-int add(int a, int b);
-
-// Main function
-int main()
-{
-    int result,c,d;
-
-    printf("C: ");
-    scanf("%d",&c);
-    printf("D: ");
-    scanf("%d",&d);
-    result = add(c, d);
-
-    printf("Sum = %d", result);
-
+#define PI 3.14
+int main() {
+    float radius = 5;
+    float area = PI * radius * radius;
+    printf("Area = %.2f", area);
     return 0;
-}
-
-// User-defined function
-int add(int a, int b)
-{
-    return a + b;
 }
