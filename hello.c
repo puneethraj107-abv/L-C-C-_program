@@ -1,10 +1,14 @@
 #include <stdio.h>
 int main()
 {
-int i=1, a = 5;
-do
+int i,j;
+for(i=1;i<=3;i++)
 {
-printf("%d\t", a*i); i++;
-}while(i <= 10);
+    for(j=1;j<=3;j++)
+    {
+        printf("*\t");
+    }
+    printf("\n");
+}
 return 0;
 }
