@@ -1,36 +1,10 @@
 #include <stdio.h>
 int main()
 {
-
-    int a, b, c, choice;
-    while(choice != 3)
-    {
-    /* Printing the available options */
-    printf("\n 1. Press 1 for addition");
-    printf("\n 2. Press 2 for subtraction");
-    printf("\n Enter your choice: ");
-    scanf("%d", &choice);
-
-    switch(choice)
-    {
-    case 1:
-        printf("Enter 2 numbers ");
-        scanf("%d%d", &a, &b);
-        c = a + b;
-        printf("%d", c);
-        break;
-    case 2:
-        printf("Enter 2 numbers ");
-        scanf("%d%d", &a, &b);
-        c = a - b;
-        printf("%d", c);
-        break;
-    default:
-        printf("you have passed a wrong key");
-        printf("\n press 3 to end program");
-        printf("\n OR \npress any other key to continue");
-    }
-    }
-    return 0;
-
+int i=1, a = 5;
+do
+{
+printf("%d\t", a*i); i++;
+}while(i <= 10);
+return 0;
 }
