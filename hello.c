@@ -1,15 +1,18 @@
+
 #include <stdio.h>
-void display()
+
+int adder(int a, int b)
 {
-    printf("Welcome to C Programming");
+    return a + b;
 }
-int add()
-{
-    return 1+2;
-}
+
 int main()
 {
-    display();
-    add();
-return 0;
+    int result;
+
+    result = adder(5, 3);
+
+    printf("Sum = %d", result);
+
+    return 0;
 }
