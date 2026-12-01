@@ -1,14 +1,12 @@
 #include <stdio.h>
-int adder(int a, int b)
+int main(int argc, char *argv[])
 {
-    return a + b;
-}
+    int i;
+    printf("Number of arguments = %d\n", argc);
 
-int main()
-{
-    int result;
-    result = adder(5, 3);
-    printf("Sum = %d", result);
-
+    for(i = 0; i < argc; i++)
+    {
+        printf("%s\n", argv[i]);
+    }
     return 0;
 }
