@@ -1,12 +1,34 @@
-#include <stdio.h>
-int main(int argc, char *argv[])
-{
+#include<stdio.h>
+#include<math.h>
+void primeFactors(int num) {
     int i;
-    printf("Number of arguments = %d\n", argc);
 
-    for(i = 0; i < argc; i++)
+    while(num % 2 == 0)
     {
-        printf("%s\n", argv[i]);
+        printf("%d, ", 2);
+        num = num/2;
     }
+
+    for(i = 3; i <= sqrt(num) ; i=i + 2)
+    {
+
+        while(num % i == 0)
+        {
+            printf("%d, ", i);
+            num = num/i;
+        }
+    }
+
+    if(num > 2) {
+        printf("%d, ", num);
+    }
+}
+int main()
+{
+    int num;
+    printf("Please enter any positive number to find factors : ");
+    scanf("%d", &num);
+    printf("The prime factors are ");
+    primeFactors(num);
     return 0;
 }
