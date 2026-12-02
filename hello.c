@@ -1,28 +1,18 @@
 #include <stdio.h>
-#include <math.h>
-void primeFactors(int num){
-    int i;
-    printf("The prime factors of the %d are ",num);
-    while(num%2==0){
-        printf("%d, ",2);
-        num=num/2;
+int main()
+{
+    int arr[]={1,2,3,4,5};
+    int length=sizeof(arr)/sizeof(arr[0]);
+    printf("original array: \n");
+    for(int i=0;i<length;i++)
+    {
+        printf("%d",arr[i]);
     }
-
-    for(i=3;i<=sqrt(num);i=i+2){
-        while(num%i==0){
-        printf("%d, ",i);
-        num=num/i;
-        }
+    printf("\n");
+    printf("array in reverse: \n");
+    for(int i=length-1;i>=0;i--)
+    {
+        printf("%d",arr[i]);
     }
-    if(num>2){
-        printf("%d, ",i);
-    }
-}
-
-int main(){
-    int num;
-    printf("Enter the prime number: ");
-    scanf("%d",& num);
-    primeFactors(num);
     return 0;
 }
