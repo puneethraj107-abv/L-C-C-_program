@@ -1,45 +1,67 @@
 #include <stdio.h>
+// Function to remove duplicate elements
+int remove_duplicate_elements(int array[], int size)
+{
+    if (size == 0 || size == 1)
+    {
+        return size;
+    }
+
+    int temp[size];
+    int j = 0;
+    int i;
+
+    // Compare adjacent elements
+    for (i = 0; i < size-1 ; i++)
+    {
+        if (array[i] != array[i + 1])
+        {
+            temp[j++] = array[i];
+        }
+    }
+    //adding the last element
+    temp[j++] = array[size - 1];
+
+    // Copy unique elements back to original array
+    for (i = 0; i < j; i++)
+    {
+        array[i] = temp[i];
+    }
+
+    return j;
+}
+
 int main()
 {
-    int n, m, i;
-    int a[101];
+    int size;
+    int i;
 
-    // Initialize all array elements to zero
-    for (i = 0; i <= 100; i++)
+    printf("Enter the number of elements: ");
+    scanf("%d", &size);
+
+    if (size < 1)
     {
-        a[i] = 0;
+        printf("Invalid array size.");
+        return 1;
     }
 
-    printf("Enter number of students: ");
-    scanf("%d", &n);
+    int array[size];
 
-    printf("\nEnter %d students marks:\n", n);
+    printf("Enter %d sorted elements: ", size);
 
-    // Count the frequency of each mark
-    for (i = 1; i <= n; i++)
+    for (i = 0; i < size; i++)
     {
-        scanf("%d", &m);
-
-        if (m >= 0 && m <= 100)
-        {
-            a[m] = a[m] + 1;
-        }
-        else
-        {
-            printf("Invalid marks! Enter marks between 0 and 100.\n");
-            i--;
-        }
+        scanf("%d", &array[i]);
     }
 
-    // Display marks and their frequencies
-    printf("\nMarks\tFrequency\n");
+    // Remove duplicates and update array size
+    size = remove_duplicate_elements(array, size);
 
-    for (i = 0; i <= 100; i++)
+    printf("Array after removing duplicates: ");
+
+    for (i = 0; i < size; i++)
     {
-        if (a[i] != 0)
-        {
-            printf("%3d\t%3d\n", i, a[i]);
-        }
+        printf("%d ", array[i]);
     }
 
     return 0;
