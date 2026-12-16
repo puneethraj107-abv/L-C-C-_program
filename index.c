@@ -1,8 +1,8 @@
 #include <stdio.h>
 int main()
 {
-    int arr[] = {25, 11, 7, 75, 56};
-    int length = sizeof(arr) / sizeof(arr[0]);
+    int array[] = {25, 11, 7, 75, 56};
+    int length = sizeof(array) / sizeof(array[0]);
     int k,i,j,temp;
 
     printf("enter the Kth smallest element you want to find: ");
@@ -12,18 +12,18 @@ int main()
     {
         for ( j = i + 1; j < length; j++)
         {
-            if (arr[i] > arr[j])
+            if (array[i] > array[j])
             {
-                 temp = arr[i];
-                arr[i] = arr[j];
-                arr[j] = temp;
+                 temp = array[i];
+                array[i] = array[j];
+                array[j] = temp;
             }
         }
     }
 
     if (k >= 1 && k <= length)
     {
-        printf("%dth smallest element: %d\n", k, arr[k - 1]);
+        printf("%dth smallest element: %d\n", k, array[k - 1]);
     }
     else
     {
