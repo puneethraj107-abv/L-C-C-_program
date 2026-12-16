@@ -18,8 +18,8 @@ int main()
         }
     }
     if(k<=length && k>=1){
-        //printf("%d is the %d th smallest element in the array.",array[k-1],k);
-        printf("%dth smallest element: %d\n", k, array[k - 1]);
+        printf("%d is the %d th smallest element in the array.",array[k-1],k);
+        //printf("%dth smallest element: %d\n", k, array[k - 1]);
     }
     else
     {
