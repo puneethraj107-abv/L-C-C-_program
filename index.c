@@ -1,67 +1,33 @@
 #include <stdio.h>
-// Function to remove duplicate elements
-int remove_duplicate_elements(int array[], int size)
-{
-    if (size == 0 || size == 1)
-    {
-        return size;
-    }
-
-    int temp[size];
-    int j = 0;
-    int i;
-
-    // Compare adjacent elements
-    for (i = 0; i < size-1 ; i++)
-    {
-        if (array[i] != array[i + 1])
-        {
-            temp[j++] = array[i];
-        }
-    }
-    //adding the last element
-    temp[j++] = array[size - 1];
-
-    // Copy unique elements back to original array
-    for (i = 0; i < j; i++)
-    {
-        array[i] = temp[i];
-    }
-
-    return j;
-}
-
 int main()
 {
-    int size;
-    int i;
+    int arr[] = {25, 11, 7, 75, 56};
+    int length = sizeof(arr) / sizeof(arr[0]);
+    int k,i,j,temp;
 
-    printf("Enter the number of elements: ");
-    scanf("%d", &size);
-
-    if (size < 1)
+    printf("enter the Kth smallest element you want to find: ");
+    scanf("%d",&k);
+    // Sort the array in ascending order
+    for ( i = 0; i < length - 1; i++)
     {
-        printf("Invalid array size.");
-        return 1;
+        for ( j = i + 1; j < length; j++)
+        {
+            if (arr[i] > arr[j])
+            {
+                 temp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = temp;
+            }
+        }
     }
 
-    int array[size];
-
-    printf("Enter %d sorted elements: ", size);
-
-    for (i = 0; i < size; i++)
+    if (k >= 1 && k <= length)
     {
-        scanf("%d", &array[i]);
+        printf("%dth smallest element: %d\n", k, arr[k - 1]);
     }
-
-    // Remove duplicates and update array size
-    size = remove_duplicate_elements(array, size);
-
-    printf("Array after removing duplicates: ");
-
-    for (i = 0; i < size; i++)
+    else
     {
-        printf("%d ", array[i]);
+        printf("Invalid value of K\n");
     }
 
     return 0;
