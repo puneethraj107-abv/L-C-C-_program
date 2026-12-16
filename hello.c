@@ -1,3 +1,4 @@
+//array counting / histogram
 #include <stdio.h>
 int main()
 {
