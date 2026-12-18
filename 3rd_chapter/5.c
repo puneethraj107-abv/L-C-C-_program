@@ -9,7 +9,7 @@ int primeFactors(int num)
     if(num < 2)
     {
         printf("Enter a number greater than 1");
-        return 0;
+        return 0;//immediately exits the function
     }
 
     printf("The prime factors of %d are: ", num);
@@ -20,7 +20,7 @@ int primeFactors(int num)
         num = num / 2;
     }
 
-    for(i = 3; i <= sqrt(num); i = i + 2)
+    for(i = 3; i <= sqrt(num); i = i + 2)//we are finding prime factors so i+2
     {
         while(num % i == 0)
         {
@@ -28,7 +28,7 @@ int primeFactors(int num)
             num = num / i;
         }
     }
-
+    //printing the remaining number
     if(num > 2)
     {
         printf("%d", num);
