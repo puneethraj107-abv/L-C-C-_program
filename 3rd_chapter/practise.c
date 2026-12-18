@@ -6,7 +6,7 @@ int main()
     int i;
     int length=sizeof(array)/sizeof(array[0]);
     printf("array in order: ");
-    for(i=0;i<length;i++){
+    for(i=0;i<length;i++){ //important to remeber its not i<=length its i<length
         printf("\n");
         printf("%d",array[i]);
     }
